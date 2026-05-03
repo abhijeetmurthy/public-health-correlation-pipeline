@@ -1,0 +1,4 @@
+# Optional Python analytics stack for local exploration.
+pandas>=2.0
+pyarrow>=15.0
+pyspark>=3.5
